@@ -1,9 +1,8 @@
 # How to Use:
 
 #### Use the setup script:
-
-1. Make it executable: `chmod +x setup_project.sh`
-2. Run it: `./setup_project.sh`
+- `cd` into the project
+- Run `./setup_project.sh`
 
 #### Fill out Secrets
 1. Duplicate the `.env.example` and rename it to `.env`
